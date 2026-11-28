@@ -7,8 +7,101 @@ Back to nature+ keeps the game you know and adds QOL improvements, a stronger to
 
 **[Download the latest version](../../releases/latest)**
  
-**[Back to nature+ v1.7 — patches and readmes](https://github.com/Fragrant-radish/HM-back-to-nature-plus/releases/tag/v1.7)**
+**[Back to nature+ v1.8 — patches and readmes](https://github.com/Fragrant-radish/HM-back-to-nature-plus/releases/tag/v1.8)**
 
+
+## New in v1.8
+
+
+### Sell more
+- **Options > Extra modes > Sell more.** A permanent choice for that save.
+- Flowers sell. Wild ones sell for 10G, grown ones for their full price: Moondrop 100G, Pink cat 70G, Blue magic red 100G and Toy flower 170G.
+- Grown and wild flowers stack separately in the rucksack and the cabinet.
+- Weeds, stones and branches sell for 1G, and critters sell too.
+- The Harvest Sprites pick flowers when it's on.
+- Flower profits are as good as an ordinary crop.
+
+
+### Help yourself
+- **Options > Extra modes > Help yourself.** A permanent choice for that save.
+- Milk Barley's cows and shear his sheep. 
+- Take the dishes at the festivals.
+- One bottle of wine a day from the wine rack in the Aja Winery cellar.
+- **Jeff's tab:** talk to Jeff three times and he offers to open a tab, 3000G of credit for the supermarket only.
+  - The tab pays before your gold, and a box in the top-left corner shows what you owe.
+  - Talk to him three times again to pay it all back in one go.
+  - Once it's paid off the tab closes and the box goes, until you open a new one.
+  
+  
+### Open bin
+- **Options > Open bin.** Off by default.
+- Press **Square** at any shipping bin with empty hands to open it. It shows everything shipped today with its picture, count and gold.
+- **X** takes one back into your rucksack, or your hands when the rucksack is full. The day's pay and the amount shipped counts go down with it.
+
+
+### Amount shipped
+- **Options > More shipped.** Off by default.
+- The counts on the Amount shipped page go up to 9999.
+- Press **Triangle** on the page for a second page with 21 more items, by season with the ores at the bottom: Blue grass, Bamboo shoot, Moondrop, Toy flower, Red grass, Pink cat, Green grass, Wild grape, Apple, Mushroom, Poisonous mushroom, Truffle, Blue magic red, Honey, Fish, Copper, Silver, Gold ore. Mystrile, Adamantite and Orichalcum. Each one has the game's own picture.
+
+
+### Sprite jobs
+- A new page at the table in the Harvest Sprites' house. Stand at the front end of the table, face it with empty hands and press X.
+- It lists all seven sprites with their face, their job, the days they have left and their harvest, water and animal skills.
+- Give a free sprite **Harvest**, **Water** or **Animals** for 2 to 30 days (Left and Right set the days), or send a working sprite home straight away. The **All** row does either for every sprite at once.
+- A sprite hired from the page takes the job even when there's nothing to do yet and starts when there is.
+- A sprite needs two hearts to be hired. On a job given from the page, a sprite that runs out of hearts goes home the next morning.
+- Talking to a sprite works the same as before.
+
+
+### Hidden numbers
+- **Options > Hidden numbers.** Off by default. Press **Triangle** on these start menu pages to show them.
+- **Help page:** each of the seven sprites' harvest, water and animal skill numbers.
+- **Summary page:** your littering count, the dog's intelligence and the horse's stamina.
+
+
+### Sheep milk
+- **Options > Sheep milk.** Off by default.
+- Sheep can be milked every second day for Milk S, M and L, with blue letters.
+- Sprites on animal duty milk them too.
+- Works in the cheese maker and in cooking.
+
+
+### Herding bell
+- **Options > Herding bell.** Off by default.
+- Press **Select** on the bell in your rucksack to switch it to herding and back. A herding bell rings higher.
+- Ring it in the barn and all the cows and sheep go out onto the farm. Ring it again and they come back in, each to its own stall. In the coop it does the same for the hens.
+- Ring it out on the farm and everything goes out, or everything comes in when they're all out.
+- The screen fades to black for a moment while they move.
+
+
+### Perfume
+- Saibara's **Girl's present** now asks Accessory or Perfume.
+- For 2500G and one each of Toy flower, Moondrop, Pink cat and Blue magic red, he makes a perfume in 3 days and hands it to you when it's ready.
+- The perfume sells for 4000G and has its own description.
+
+
+### Faster rod
+- **Options > Faster rod.** Off by default.
+- Casting, the splash and reeling in run twice as fast, and fish bite sooner.
+
+
+### New things in the world
+- Five new power berries, each found once.
+- Won's Miracle berry adds 5 to your maximum stamina, so it can reach 255.
+- A new Harvest Goddess scene on your 30th offering.
+- Chocolate at the Supermarket (100G) once you've bought every rucksack, with its own description. 
+
+
+### Options
+- A new **Active modes** page shows every permanent mode you have turned on.
+- The Options page is split in two. The on/off switches are on the front page, and the one-time choices have their own page, **Extra modes**.
+
+
+### Fixes
+- Harvest Sprites no longer pick up and ship a sprinkler standing on the field.
+
+This version has a few easter eggs hidden in it and I will eventually release the locations of all the new power berries.
 
 ## New in v1.7
 
@@ -253,6 +346,11 @@ Each one costs lumber and gold, takes 3 nights to build and a letter arrives in 
 - Proposing to a girl in the week before her rival's wedding cancelled the wrong couple's wedding and she could end up married to her rival as well as you. Very rare and hard to trigger in the original but with marry all you might race a rival to his wedding day. Now the right wedding is cancelled.
 - The top of the axe's swing trail stayed grey on every tier. It now matches the tool's colour.
 - An old animal could vanish without a trace when a different animal died of sickness. It no longer does. This was never intended, animals were supposed to pass away with age, at 3 years for chickens and sheep and 8 years for cows. In the original release that never happens, so every animal lives forever as long as none get sick. But when one dies of sickness and the funeral scene plays, every animal marked as old disappears along with it.
+- Orange cup seeds can only be sown in the Hothouse, as their text says.
+- The game no longer freezes at the 100-year cedar on the mountain. In the original, swinging the axe at the cedar starts its scene, and if that same swing made the farmer tired, the game loaded the tired animation at the same moment as the scene. The two clashed and the game froze. Now the tired animation plays and the scene follows a moment later. The same fix covers any tool swing that starts a scene and tires the farmer.
+- Harvest Sprites now harvest Orange cup fruit like any other crop.
+- Sick cows and sheep now show correctly on the status page.
+
 
 ## How to install
 
@@ -267,7 +365,7 @@ A .chd of the USA disc works too. Turn it back into .bin/.cue first with `chdman
 
 1. Back up your original .bin.
 2. Get Delta Patcher (or any xdelta3 patcher).
-3. Original file = your clean .bin. Patch file = `Harvest.Moon.Back.To.Nature.Plus.v1.7.xdelta`.
+3. Original file = your clean .bin. Patch file = `Harvest.Moon.Back.To.Nature.Plus.v1.8.xdelta`.
 4. Apply. Point your .cue at the new .bin (rename the .bin to match, or edit the .cue's first line).
 5. Play on an emulator (DuckStation, ePSXe, etc.) or burn it.
 
