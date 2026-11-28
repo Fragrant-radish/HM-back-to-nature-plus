@@ -15,7 +15,7 @@ Back to nature+ keeps the game you know and adds QOL improvements, a stronger to
 
 ### Sell more
 - **Options > Extra modes > Sell more.** A permanent choice for that save.
-- Flowers sell. Wild ones sell for 10G, grown ones for their full price: Moondrop 100G, Pink cat 70G, Blue magic red 100G and Toy flower 170G.
+- Flowers sell. Wild ones sell for 10G, harvested ones for their full price: Moondrop 100G, Pink cat 70G, Blue magic red 100G and Toy flower 170G.
 - Grown and wild flowers stack separately in the rucksack and the cabinet.
 - Weeds, stones and branches sell for 1G, and critters sell too.
 - The Harvest Sprites pick flowers when it's on.
