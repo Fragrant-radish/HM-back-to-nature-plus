@@ -7,7 +7,166 @@ Back to nature+ keeps the game you know and adds QOL improvements, a stronger to
 
 **[Download the latest version](../../releases/latest)**
  
-**[Back to nature+ v1.8 — patches and readmes](https://github.com/Fragrant-radish/HM-back-to-nature-plus/releases/tag/v1.8)**
+**[Back to nature+ v1.9 — patches and readmes](https://github.com/Fragrant-radish/HM-back-to-nature-plus/releases/tag/v1.9)**
+
+
+## New in v1.9
+
+
+### Harvest Sprites
+
+**Perks at 255**
+- **Harvest 255:** crops are shipped where they are picked.
+- **Water 255:** waters three squares across.
+- **Animals 255:** milk, wool and eggs are shipped where the sprite stands.
+
+**Makers**
+- If you own a mayonnaise or cheese maker, giving an Animals job asks **"Use the makers?"**
+- Yes: sprites turn milk into cheese, wool into yarn and eggs into mayonnaise, with the makers you own.
+- Not in a Classic game.
+
+**Animal job**
+- Sprites now feed, milk, shear and collect eggs for the whole barn and coop while you sleep through the day.
+- How fast each sprite works depends on its Animals skill:
+  - Under 100: 0 to 2 animals an hour.
+  - 100 to 199: 1 to 3 animals an hour.
+  - 200 or more: 2 to 4 animals an hour, enough for a full barn of 20.
+- **If you stay awake,** sprites walk to each animal, so it takes longer. One sprite at max skill finishes the barn but not the coop. Two maxed out sprites finish both.
+- Sprites now carry chicken feed as a pile of grain, the same as the farmer does. In the original they carried it as a feed bag.
+
+
+### The dog follows you
+- **Options > Extra settings > Dog follows.** Off by default.
+- Pick the dog up and press **Square**: he barks and follows you. Pick him up and press Square again to stop.
+- He follows you on the farm, through town and up the mountain. He does not go into buildings. He waits outside and joins you again when you come out.
+- He keeps up with the running boots.
+- A day of following trains him like a game of ball. His Intel goes up overnight, the puppy's too.
+
+
+### Radishes
+- A new crop. **Won sells Radish seeds for 80G a bag.**
+- Sow them in spring or in the Hothouse. They are ripe on the third morning, one harvest.
+- A radish sells for **40G**.
+- You can eat them, ship them and give them away. People react to a radish as they do to a turnip. No recipe uses one.
+- The Harvest Sprites harvest, carry and ship them.
+- Won does not sell them in a Classic game.
+
+
+### Gold Sprinklers
+- Two more sprinklers at Saibara's. His sprinklers now sit under one **Sprinklers** row.
+- **Gold Sprinkler:** 6,000G + a Gold ore + a Mystrile ore. Waters 9 squares on each side of it (18).
+- **Big Gold Sprinkler:** 15,000G + a Gold ore + an Adamantite ore. Waters 9 squares at each corner (36).
+- All four sprinklers show on the farm overview (Select), each on its square, on snow in winter too.
+
+
+### Sickle harvest
+- Press **Select** on the sickle in the rucksack (Equip) window to switch it between cutting and harvesting. It has its own sound, taken from an unused sound in the game.
+- A harvest swing picks one ripe crop straight into your rucksack. No charged swings.
+- With Sell more on it also picks flowers and weeds.
+- No Options switch, it is always there.
+
+
+### Calming Bell
+- Barley sells it in the Bell's row once you own a Bell. **3000G.** Not in a Classic game.
+- Ring it in the barn: after a short fade every cow and sheep stands at its own trough and stays there until you ring it in the barn again. It holds through nights and saves.
+- Animals you lead in by hand while it is on go straight to their trough.
+- Anywhere else it rings like the ordinary bell.
+
+
+### Herding Bell
+- **The Options > Herding bell switch of v1.8 is gone.** Herding is now an upgrade, bring the Bell and a Gold ore to Saibara and for 3000G he makes it the **Herding Bell** in 3 days.
+- **Select** on it in the rucksack screen goes round five settings: its own ring, herd all, cows, sheep, hens. Each press tells you which: the bell's ring, the higher herding ring, a moo, a baa, a cluck.
+- With cows, sheep or hens picked: ring it outside on the farm and that kind comes out to where you are standing (on the free squares round you; the column you stand in is kept clear). Ring it again when none of that kind is inside and they go back in.
+- Rung inside the barn or coop it moves only the kind picked. In the other building it is the ordinary ring.
+- Herd all works as it did in v1.8.
+
+
+### Less animal noise
+- **Options > Extra settings > Less animal noise.** Off by default. Works in a Classic game too.
+- On: you hear one moo, one baa and one cluck each time you enter an area. The rest stay quiet (outside, the barn, the coop, the ranch).
+- The hens' once-a-visit clucking outside is part of this option now. With it off the hens cluck as in the original game.
+
+
+### Birthdays
+- **Options > Extra settings > Birthdays.** Off by default.
+- The Villagers page shows everyone's birthday. On the day a wrapped present sits by the date and their hearts turn red.
+- The Harvest Sprites' birthdays show on the Help page the same way: the date beside each sprite, red hearts on the day.
+
+
+### Bigger stocks
+- **Bigger stocks:** lumber, fodder, fish food and chicken feed now go up to **9,999**. You can buy up to 9,999 at a time. In the How many box L1/R1 moves by 100 and L2/R2 by 1000. The signs show all four digits.
+- Everything else still stops at 99.
+- **Bulk buying** at the Aja Winery, the Clinic and the horse race exchange: choose how many. Extras go to your rucksack and what doesn't fit goes to the fridge.
+
+
+### Split a stack
+- Press **Square** on a pile to take just one item off at a time (Rucksack, fridge and cabinet)
+
+
+### Stones and branches
+- **Options > Extra modes > Wild weather > Stones & branches.** A permanent choice for that save.
+- Stones and branches turn up on the field with the weeds, all year. In winter only stones and branches, at half the pace.
+- The first morning of spring, summer and fall may bring big ones: up to 5 stumps, 5 big stones and 3 rocks, each with a 1 in 2 chance.
+- The big ones need a clear 2x2 patch of plain soil. Never on hoed ground, crops or anything on the field. The small ones can also land on an empty hoed square and turn it back to plain soil like a weed does.
+
+
+### Fenced crops
+- **Options > Extra modes > Fenced crops.** A permanent choice for that save.
+- Each night every crop, flower and patch of grass outside a lumber pen has a 1 in 4 chance of being eaten.
+- Only lumber you place counts as fence. Rotted lumber does not. A pen may have one gap.
+- The extra field counts as part of the main field. The Hothouse is always safe.
+
+
+### Restricted seeds
+- **Options > Extra modes > Hard seasons > Restricted seeds.** A permanent choice for that save.
+- Every year most seeds are missing from the shops for the whole year
+- Grass seed is rolled again every season.
+- Flower seeds and Orange cup seeds are always on Won's shelf, unless Sell more is on. Then they go missing as often as his crop seeds.
+- Plants in the Hothouse die at every change of season. Grass stays.
+- Seed bags you have stored spoil on the first morning of each year (not grass seed).
+- Can be on with Random profits and with All seeds.
+
+
+### Random profits
+- **Options > Extra modes > Hard seasons > Random profits.** A permanent choice for that save.
+- From day one, every crop's sell price is drawn again each year from the game's own fifteen crop prices. A turnip can sell like a pineapple, and a pineapple like a turnip.
+- Seed prices stay as they are.
+- The shipping report and the bin show the year's prices.
+- With Sell more on, grown flowers get a yearly price too, drawn from the flowers' own prices.
+- Crops you have stored spoil on the first morning of each year. The one in your hands is kept.
+- Can be on together with Restricted seeds.
+
+
+### Help yourself
+- **Stealing grapes:** in fall, press X at a vineyard grape to take it as a wild grape. One per spot, 6 a day, and they are all back every morning.
+- In Year 1 you can't take any from the moment you say yes to the harvest job (Fall 14) until the end of Fall 20, unless Duke threw you off the job.
+
+
+### Options
+- **Extra settings.** The on / off switches now have their own page: Options > Extra settings. Text speed, Stamina bar and Clock settings stay on the front page. Every switch keeps the setting it had.
+- The front page's order is now: Shuffle field (the first day only), Active modes, Extra modes, Extra settings, Text speed, Stamina bar, Clock settings.
+- The Easy seasons page is gone. **No hurricanes** is now on the Wild weather page, under Rainy mineral town. Saves that had it on keep it.
+
+
+### Fixes
+- **Automatic feeders (Gotz):** the troughs are now filled in the morning, each animal's own trough, so you see them full and the sprites don't fill them by hand. Feed left over goes back to your stock.
+- **Open bin:** crops from the season before (a pineapple in fall, for example) were shown as withered plants. 
+- **Rucksack window:** stacks of items can be swapped around in the Equip window, as in the fridge and cabinet.
+- **Sprite Jobs page:** the window was stretched too tall, almost touching the top and bottom of the screen. It is the right size now.
+
+
+### Fixes for The Harvest Sprites
+- Ten Harvest Sprite faults are fixed:
+  - While you slept during the day, they stopped milking and shearing once every animal had been praised, leaving about half the barn unfinished.
+  - While you slept, they only got to one animal an hour.
+  - While you slept, they kept only the last egg they picked up each hour and lost the rest.
+  - If you went to bed while a sprite was carrying feed, the feed was thrown away and an animal went hungry.
+  - After you slept during the day, the animal a sprite had been walking to was skipped.
+  - A pregnant cow or sheep trapped them in a loop, they kept going back to her.
+  - Outside, they stopped collecting once every animal had been praised, and never picked up eggs when only hens were out.
+  - They could walk into the Hothouse but not back out.
+  - They could get stuck in the horse's stable all night.
+  - A sprite could walk to the shipping bin with empty hands and leave a blank 0G row on the shipping report.
 
 
 ## New in v1.8
@@ -350,7 +509,9 @@ Each one costs lumber and gold, takes 3 nights to build and a letter arrives in 
 - The game no longer freezes at the 100-year cedar on the mountain. In the original, swinging the axe at the cedar starts its scene, and if that same swing made the farmer tired, the game loaded the tired animation at the same moment as the scene. The two clashed and the game froze. Now the tired animation plays and the scene follows a moment later. The same fix covers any tool swing that starts a scene and tires the farmer.
 - Harvest Sprites now harvest Orange cup fruit like any other crop.
 - Sick cows and sheep now show correctly on the status page.
-
+- Thrown chicken feed now scatters. In the original it always blinked out whole. The scattered picture was in the game but never connected to the feed.
+- Cutting grass in the Hothouse in spring no longer shows a broken eggplant.
+- Cutting grass in the Hothouse in winter now shows the cut grass. It showed nothing before.
 
 ## How to install
 
@@ -365,7 +526,7 @@ A .chd of the USA disc works too. Turn it back into .bin/.cue first with `chdman
 
 1. Back up your original .bin.
 2. Get Delta Patcher (or any xdelta3 patcher).
-3. Original file = your clean .bin. Patch file = `Harvest.Moon.Back.To.Nature.Plus.v1.8.xdelta`.
+3. Original file = your clean .bin. Patch file = `Harvest.Moon.Back.To.Nature.Plus.v1.9.xdelta`.
 4. Apply. Point your .cue at the new .bin (rename the .bin to match, or edit the .cue's first line).
 5. Play on an emulator (DuckStation, ePSXe, etc.) or burn it.
 
@@ -386,7 +547,18 @@ A separate one-change patch for people who want the **original game with only th
 - Talking to your horse doesn’t raise his hearts, that’s how the original game works. Whistle for him with L2 when you’re in the same area and he comes running and that counts as talking to him.
 - Cheat codes: the mod doesn’t change how cheats work. Your emulator may not list its built-in cheats for the patched disc, so add your codes by hand.
 - Codes for gold, stamina, tools, items and hearts work as normal. Avoid codes with an address from 800B7E20 to 8013FFFF, such as the “no dead animals” and dog or horse heart codes. They were made for the original game’s code and can break things in the mod.
- 
+- **Fatigue and the Mystic Berry:** every tool use costs extra fatigue in rain or snow (+1), late at night (+1 from 10 PM, +2 after midnight) and with no stamina left (+2). The Mystic Berry halves it, so bad weather stops costing anything extra.
+- **Horse and dog:** the horse's stamina and the dog's intelligence go up once a night if you rode him or played ball with the dog that day (up to 255). The horse gains 1, 2 or 3 depending on how much he likes you, 3 only once he is close to full hearts. The dog gains 3 almost from the start: only a dog that barely knows you gets 1 or 2.
+- **Littering** only counts in town and inside its buildings. It tops out at 15 and costs every villager a little friendship each time. Each confession at the church takes one off.
+- **The grape job (Year 1 only):** on the morning of Fall 14 you're asked at your door to help with the grape harvest. It runs Fall 15-20 from 10 AM and pays 50G a grape (all 16 = 800G). Try to leave with a grape and Duke tells you off and you're out of the job for good.
+
+
+## The original game's easter eggs
+- **Year 1, Fall 20-30:** if you told Cliff about the orchard job, one morning your farmer eats a Super Ultra Great Delicious Wonderful Apple instead of breakfast.
+- **If your wife has been unhappy and gone home,** she comes back on a festival morning and you eat the Food Fiasco she made (any festival day except Spring 8).
+- **From Year 2,** if you never told Cliff about the orchard job, he leaves town, and the morning he goes your farmer eats a Food Fiasco. Once only.
+
+
 
 
 ## Found a bug?
